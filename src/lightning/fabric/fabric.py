@@ -883,7 +883,7 @@ class Fabric:
             state: A dictionary of objects whose state will be restored in-place from the checkpoint path.
                 If no state is given, then the checkpoint will be returned in full.
             strict: Whether to enforce that the keys in `state` match the keys in the checkpoint.
-            weights_only: Defaults to ``None``. If ``True``, restricts loading to ``state_dicts`` of plain
+            weights_only[Optional]: Defaults to ``None``. If ``True``, restricts loading to ``state_dicts`` of plain
                 ``torch.Tensor`` and other primitive types. If loading a checkpoint from a trusted source that contains
                 custom objects (e.g., ``omegaconf.listconfig.ListConfig``), use ``weights_only=False``. If loading
                 checkpoint from an untrusted source, we recommend using ``weights_only=True``. For more information,
